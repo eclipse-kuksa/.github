@@ -1,5 +1,6 @@
 # Security Policy
 
+This Eclipse Foundation Project adheres to the [Eclipse Foundation Vulnerability Reporting Policy](https://www.eclipse.org/security/policy/).
 
 ## How To Report a Vulnerability
 
@@ -14,6 +15,7 @@ Instead,
    * [KUKSA Python SDK](https://github.com/eclipse-kuksa/kuksa-python-sdk/security/advisories/new)
    * [KUKSA CAN Provider](https://github.com/eclipse-kuksa/kuksa-can-provider/security/advisories/new)
 
+You can find more information about reporting and disclosure at the [Eclipse Foundation Security page](https://www.eclipse.org/security/).
 
 Please include as much of the information listed below as you can to help us better understand and resolve the issue:
 
